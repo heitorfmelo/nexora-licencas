@@ -1,0 +1,56 @@
+<a href="https://heitorfmelo.github.io"><img src="./assets/banner.svg" alt="Nexora Licenças" width="100%"></a>
+
+# 🔐 Nexora Licenças · Controle dos Clientes
+
+![Uso](https://img.shields.io/badge/Plataforma_interna-ffc94d?style=for-the-badge&labelColor=0a0720)
+![Python](https://img.shields.io/badge/Python-Flask-3776AB?logo=python&logoColor=white&style=for-the-badge&labelColor=0a0720)
+![Segurança](https://img.shields.io/badge/Assinatura-Ed25519-0a0720?style=for-the-badge&labelColor=0a0720)
+
+> **Repositório vitrine.** O código-fonte é mantido em ambiente privado. Este documento explica como os sistemas Nexora ficam sob controle depois de vendidos.
+
+---
+
+## 🎯 Para que serve
+
+Quando um sistema é vendido e instalado no servidor do cliente, quem vendeu costuma perder o controle: não sabe se está em uso, em quantas máquinas, nem consegue suspender quando o contrato acaba.
+
+O **Nexora Licenças** é a central que resolve isso para os produtos da Nexora Team.
+
+---
+
+## ⚙️ Funcionalidades
+
+* **Uma licença por cliente e por produto**, com validade e plano.
+* **Acompanhamento:** cada instalação avisa a central de tempos em tempos, então dá para ver quem está ativo e quando foi o último contato.
+* **Suspender e liberar com um clique**, com a mensagem que o cliente vai ver na tela.
+* **Funciona sem internet por um período:** se a central sair do ar, o cliente continua trabalhando até o fim da tolerância.
+
+---
+
+## 🧠 Engenharia
+
+* **Respostas assinadas digitalmente (Ed25519):** o sistema do cliente só aceita a resposta verdadeira da central, então não dá para falsificar uma licença.
+* **Módulo cliente reutilizável:** o mesmo componente vai dentro do **Nexora Estoque**, do **Nexora Refeitório** e do **Nexora Rádio**.
+* O **Nexora Studio**, que é assinatura hospedada, é controlado pelo próprio painel de assinaturas.
+
+---
+
+## 🛠️ Stack
+
+`Python` • `Flask` • `SQLAlchemy` • `Ed25519` • `REST API` • `Dart (módulo do app)`
+
+---
+
+<div align="center">
+
+### 💬 Quer um sistema com licença e suporte acompanhados?
+
+Todo produto Nexora vem com licença, atualizações e suporte direto comigo.
+
+<a href="https://wa.me/5579998500905?text=Ol%C3%A1%20Heitor%21%20Vi%20o%20Nexora%20Licen%C3%A7as%20no%20GitHub%20e%20quero%20saber%20mais."><img src="https://raw.githubusercontent.com/heitorfmelo/heitorfmelo/main/assets/btn/whatsapp.svg" alt="Falar no WhatsApp" height="56"></a>
+<a href="https://heitorfmelo.github.io"><img src="https://raw.githubusercontent.com/heitorfmelo/heitorfmelo/main/assets/btn/portfolio.svg" alt="Portfólio 3D" height="56"></a>
+<a href="https://github.com/heitorfmelo"><img src="https://raw.githubusercontent.com/heitorfmelo/heitorfmelo/main/assets/btn/github.svg" alt="Todos os produtos" height="56"></a>
+
+<sub>© Nexora Team · Heitor Freitas Melo · Todos os direitos reservados. Repositório vitrine: o código-fonte não é público.</sub>
+
+</div>
