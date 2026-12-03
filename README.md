@@ -35,6 +35,15 @@ O **Nexora Licenças** é a central que resolve isso para os produtos da Nexora 
 
 ---
 
+## 📋 Detalhes da licença
+
+* **Validade e número de computadores** por cliente, com aviso dentro do sistema antes de vencer.
+* **Até 7 dias sem internet:** o cliente continua trabalhando enquanto a central não responde.
+* **Painel do dono:** licenças em uso, vencimentos, última conexão de cada instalação e histórico.
+* **Atualizações do banco de dados sem perder informação** em cada nova versão dos produtos.
+
+---
+
 ## 🛠️ Stack
 
 `Python` • `Flask` • `SQLAlchemy` • `Ed25519` • `REST API` • `Dart (módulo do app)`
