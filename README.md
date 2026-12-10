@@ -38,7 +38,7 @@ O **Nexora Licenças** é a central que resolve isso para os produtos da Nexora 
 ## 🧠 Engenharia
 
 * **Respostas assinadas digitalmente (Ed25519):** o sistema do cliente só aceita a resposta verdadeira da central, então não dá para falsificar uma licença.
-* **Módulo cliente reutilizável:** o mesmo componente vai dentro do **Nexora Estoque**, do **Nexora Refeitório** e do **Nexora Rádio**.
+* **Módulo cliente reutilizável:** o mesmo componente vai dentro do **Nexora Estoque**, do **Nexora Refeitório**, do **Nexora Rádio** e do **Nexora Agenda** (chaves AGND-).
 * O **Nexora Studio**, que é assinatura hospedada, é controlado pelo próprio painel de assinaturas.
 
 ---
