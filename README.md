@@ -10,6 +10,14 @@
 
 ---
 
+## 📸 Telas
+
+<table>
+<tr><td width="50%" valign="top"><img src="docs/telas/licencas_painel.jpg" alt="Nexora Licenças: licenças em uso, vencimentos e conexões de cada cliente" width="100%"><br><sub>Nexora Licenças: licenças em uso, vencimentos e conexões de cada cliente</sub></td><td width="50%" valign="top"><img src="docs/telas/licencas_licenca.jpg" alt="Ficha da licença com instalações, validade e histórico" width="100%"><br><sub>Ficha da licença com instalações, validade e histórico</sub></td></tr>
+</table>
+
+---
+
 ## 🎯 Para que serve
 
 Quando um sistema é vendido e instalado no servidor do cliente, quem vendeu costuma perder o controle: não sabe se está em uso, em quantas máquinas, nem consegue suspender quando o contrato acaba.
@@ -47,6 +55,12 @@ O **Nexora Licenças** é a central que resolve isso para os produtos da Nexora 
 ## 🛠️ Stack
 
 `Python` • `Flask` • `SQLAlchemy` • `Ed25519` • `REST API` • `Dart (módulo do app)`
+
+---
+
+## ✅ Qualidade
+
+**84 testes automatizados**, revisados em dezembro de 2026. Cada tela é aberta com cada perfil (sem login, operador, gestor, auditor e administrador) para conferir quem entra e quem é barrado, inclusive nos envios, e os fluxos completos são testados do começo ao fim.
 
 ---
 
