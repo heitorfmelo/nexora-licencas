@@ -60,7 +60,14 @@ O **Nexora Licenças** é a central que resolve isso para os produtos da Nexora 
 
 ## ✅ Qualidade
 
-**84 testes automatizados**, revisados em dezembro de 2026. Cada tela é aberta com cada perfil (sem login, operador, gestor, auditor e administrador) para conferir quem entra e quem é barrado, inclusive nos envios, e os fluxos completos são testados do começo ao fim.
+**86 testes automatizados**, revisados em dezembro de 2026. Cada tela é aberta com cada perfil (sem login, operador, gestor, auditor e administrador) para conferir quem entra e quem é barrado, inclusive nos envios, e os fluxos completos são testados do começo ao fim.
+
+### 🆕 Novidades (dezembro de 2026)
+
+- Teste de carga com 2 mil clientes e 3 mil licenças: painel de 3,1 s para 0,38 s, licenças de 3,9 s para 0,21 s e clientes de 1,6 s para 0,13 s.
+- Listas com 50 por página, mantendo os filtros ao trocar de página.
+- 3.000 sistemas conferindo a licença ao mesmo tempo, sem nenhum erro.
+- Excluir cliente agora é excluir de verdade, quando as licenças dele estão suspensas.
 
 ---
 
