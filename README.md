@@ -3,7 +3,10 @@
 # 🔐 Nexora Licenças · Controle dos Clientes
 
 ![Uso](https://img.shields.io/badge/Plataforma_interna-ffc94d?style=for-the-badge&labelColor=0a0720)
-![Python](https://img.shields.io/badge/Python-Flask-3776AB?logo=python&logoColor=white&style=for-the-badge&labelColor=0a0720)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge&labelColor=0a0720)
+![Next.js](https://img.shields.io/badge/Next.js_16-000000?logo=nextdotjs&logoColor=white&style=for-the-badge&labelColor=0a0720)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white&style=for-the-badge&labelColor=0a0720)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=for-the-badge&labelColor=0a0720)
 ![Segurança](https://img.shields.io/badge/Assinatura-Ed25519-0a0720?style=for-the-badge&labelColor=0a0720)
 
 > **Repositório vitrine.** O código-fonte é mantido em ambiente privado. Este documento explica como os sistemas Nexora ficam sob controle depois de vendidos.
@@ -14,6 +17,7 @@
 
 <table>
 <tr><td width="50%" valign="top"><img src="docs/telas/licencas_painel.jpg" alt="Nexora Licenças: licenças em uso, vencimentos e conexões de cada cliente" width="100%"><br><sub>Nexora Licenças: licenças em uso, vencimentos e conexões de cada cliente</sub></td><td width="50%" valign="top"><img src="docs/telas/licencas_licenca.jpg" alt="Ficha da licença com instalações, validade e histórico" width="100%"><br><sub>Ficha da licença com instalações, validade e histórico</sub></td></tr>
+<tr><td colspan="2" valign="top"><img src="docs/telas/licencas_diagnostico.jpg" alt="Diagnóstico da central: erros com código, testes do servidor e a última cópia de segurança" width="100%"><br><sub>Diagnóstico da central: erros com código, testes do servidor e a última cópia de segurança</sub></td></tr>
 </table>
 
 ---
@@ -54,19 +58,23 @@ O **Nexora Licenças** é a central que resolve isso para os produtos da Nexora 
 
 ## 🛠️ Stack
 
-`Python` • `Flask` • `SQLAlchemy` • `Ed25519` • `REST API` • `Dart (módulo do app)`
+`TypeScript` • `Node.js` • `NestJS` • `Prisma` • `PostgreSQL` • `Next.js 16` • `React 19` • `Tailwind CSS` • `shadcn/ui` • `Ed25519` • `API REST` • `Dart (módulo do app)` • `Docker Compose` • `Vitest` • `Playwright` • `axe-core` • `GitHub Actions`
 
 ---
 
 ## ✅ Qualidade
 
-**86 testes automatizados**, revisados em dezembro de 2026. Cada tela é aberta com cada perfil (sem login, operador, gestor, auditor e administrador) para conferir quem entra e quem é barrado, inclusive nos envios, e os fluxos completos são testados do começo ao fim.
+**418 testes automatizados** (384 no servidor e 34 no navegador, no computador e no celular), rodados em 25/12/2026. Cada tela é aberta com cada perfil (sem login e dono da central) para conferir quem entra e quem é barrado, inclusive nos envios.
+
+Antes de cada versão eu ataco o próprio sistema: nas **129 tentativas** feitas contra os cinco sistemas web da Nexora, todas foram barradas. Nenhuma biblioteca com falha conhecida (`npm audit`) e nenhuma violação de acessibilidade (`axe-core`).
 
 ### 🆕 Novidades (dezembro de 2026)
 
-- Teste de carga com 2 mil clientes e 3 mil licenças: painel de 3,1 s para 0,38 s, licenças de 3,9 s para 0,21 s e clientes de 1,6 s para 0,13 s.
+- **Reescrito em TypeScript**, com Next.js 16, React 19, NestJS, Prisma e PostgreSQL. O visual e todas as funções foram mantidos e conferidos tela a tela.
+- **Tela de Diagnóstico**, só para o administrador: cada erro com um código, testes do servidor na hora, telas lentas e a última cópia de segurança. Não guarda nome, IP nem o que a pessoa digitou, e some em 90 dias.
+- Teste de estresse com 5 mil licenças e 4 mil clientes, com 600 acessos ao mesmo tempo, sem nenhum erro.
+- Cópia de segurança diária com restauração testada, e tudo sobe com `docker compose up`.
 - Listas com 50 por página, mantendo os filtros ao trocar de página.
-- 3.000 sistemas conferindo a licença ao mesmo tempo, sem nenhum erro.
 - Excluir cliente agora é excluir de verdade, quando as licenças dele estão suspensas.
 
 ---
