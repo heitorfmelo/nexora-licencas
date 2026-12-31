@@ -35,6 +35,8 @@ O Nexora Licenças é a central que resolve isso para os produtos da Nexora Team
 * Uma licença por cliente e por produto, com validade e plano.
 * Acompanhamento: cada instalação avisa a central de tempos em tempos, então dá para ver quem está ativo e quando foi o último contato.
 * Suspender e liberar com um clique, com a mensagem que o cliente vai ver na tela.
+* Renovar várias licenças de uma vez, com o aviso do WhatsApp pronto para cada cliente.
+* Resumo do mês em PDF e usuários com perfis diferentes.
 * Funciona sem internet por um período: se a central sair do ar, o cliente continua trabalhando até o fim da tolerância.
 
 ---
@@ -64,12 +66,14 @@ O Nexora Licenças é a central que resolve isso para os produtos da Nexora Team
 
 ## Qualidade
 
-418 testes automatizados (384 no servidor e 34 no navegador, no computador e no celular), rodados em 25/12/2026. Cada tela é aberta com cada perfil (sem login e dono da central) para conferir quem entra e quem é barrado, inclusive nos envios.
+823 testes automatizados, no servidor e no navegador (computador e celular), rodados em 31/12/2026. Cada tela é aberta com cada perfil (sem login e dono da central) para conferir quem entra e quem é barrado, inclusive nos envios.
 
-Antes de cada versão eu ataco o próprio sistema: nas 129 tentativas feitas contra os cinco sistemas web da Nexora, todas foram barradas. Nenhuma biblioteca com falha conhecida (`npm audit`) e nenhuma violação de acessibilidade (`axe-core`).
+Antes de cada versão eu ataco o próprio sistema: nas 355 tentativas feitas contra os seis sistemas web da Nexora, todas foram barradas. Nenhuma biblioteca com falha conhecida (`npm audit`) e nenhuma violação de acessibilidade (`axe-core`).
 
 ### Novidades (dezembro de 2026)
 
+- Renovação de várias licenças de uma vez, com aviso pelo WhatsApp antes de vencer.
+- Produtos cadastrados pela tela, usuários com perfis, entrada em duas etapas e resumo do mês em PDF.
 - Reescrito em TypeScript, com Next.js 16, React 19, NestJS, Prisma e PostgreSQL. O visual e todas as funções foram mantidos e conferidos tela a tela.
 - Tela de Diagnóstico, só para o administrador: cada erro com um código, testes do servidor na hora, telas lentas e a última cópia de segurança. Não guarda nome, IP nem o que a pessoa digitou, e some em 90 dias.
 - Teste de estresse com 5 mil licenças e 4 mil clientes, com 600 acessos ao mesmo tempo, sem nenhum erro.
