@@ -64,6 +64,23 @@ O Nexora Licenças é a central que resolve isso para os produtos da Nexora Team
 
 ---
 
+## O comercial
+
+<table>
+<tr>
+<td width="34%" valign="top"><a href="https://www.instagram.com/_nexorateam/"><img src="docs/telas/comercial.jpg" alt="Capa do comercial do Nexora Licenças" width="100%"></a></td>
+<td valign="middle">
+
+Seu programa roda em doze computadores: quantos pagam? O comercial se passa numa sala de servidores e mostra a central em uso, com a validade e as instalações de cada cliente.
+
+Fiz o vídeo do roteiro ao som: cenário, luz e câmera em 3D no Blender, e a tela é a do sistema funcionando, com dados fictícios.
+
+[Assistir no Instagram @_nexorateam](https://www.instagram.com/_nexorateam/)
+
+</td>
+</tr>
+</table>
+
 ## Qualidade
 
 823 testes automatizados, no servidor e no navegador (computador e celular), rodados em 31/12/2026. Cada tela é aberta com cada perfil (sem login e dono da central) para conferir quem entra e quem é barrado, inclusive nos envios.
